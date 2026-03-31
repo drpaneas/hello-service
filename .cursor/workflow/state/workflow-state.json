@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "mode": "greenfield",
+  "updated_at": "2026-03-31T08:47:49.745813Z",
+  "repository": {
+    "root_dir": "/Users/pgeorgia/gocode/src/github.com/drpaneas",
+    "module_path": "github.com/drpaneas/hello-service",
+    "owner": "drpaneas",
+    "name": "hello-service",
+    "git_initialized": true,
+    "has_github_remote": true,
+    "remotes": [
+      {
+        "name": "origin",
+        "url": "https://github.com/drpaneas/hello-service.git",
+        "host": "github.com",
+        "owner": "drpaneas",
+        "repo": "hello-service"
+      }
+    ]
+  },
+  "queue": {
+    "active_milestone": {},
+    "active_issue": {}
+  },
+  "pull_request": {
+    "awaiting_user_merge": false,
+    "last_merged_at": "0001-01-01T00:00:00Z"
+  },
+  "release": {
+    "last_released_at": "0001-01-01T00:00:00Z"
+  },
+  "workers": {
+    "last_run": {
+      "started_at": "0001-01-01T00:00:00Z",
+      "completed_at": "0001-01-01T00:00:00Z",
+      "success": false
+    }
+  },
+  "convergence": {
+    "last_verification_at": "0001-01-01T00:00:00Z",
+    "last_verification_passed": false,
+    "last_evaluation": {
+      "evaluated_at": "0001-01-01T00:00:00Z"
+    },
+    "last_evaluation_invalidated_at": "0001-01-01T00:00:00Z"
+  }
+}

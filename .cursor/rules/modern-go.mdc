@@ -1,0 +1,13 @@
+---
+description: Modern Go 1.26 coding guidance for Go files
+globs: **/*.go
+alwaysApply: false
+---
+
+# Modern Go
+
+- Target Go 1.26 unless the repository already uses a higher version.
+- Prefer standard library and modern built-ins before new dependencies.
+- Use modern packages and helpers such as `cmp`, `slices`, `maps`, `min`, and `max` when they simplify code.
+- Prefer clear APIs, small interfaces, direct error handling, and simple concurrency patterns.
+- Avoid legacy patterns when a modern Go 1.21+ or 1.26 alternative is clearer.

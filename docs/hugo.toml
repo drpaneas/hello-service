@@ -1,0 +1,7 @@
+baseURL = "https://drpaneas.github.io/hello-service/"
+languageCode = "en-us"
+title = "Hello Service"
+disableKinds = ["taxonomy", "term"]
+
+[params]
+description = "Documentation for Hello Service"

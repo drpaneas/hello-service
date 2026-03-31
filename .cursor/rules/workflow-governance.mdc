@@ -1,0 +1,19 @@
+---
+description: Core workflow governance for the Go orchestration toolkit
+alwaysApply: true
+---
+
+# Workflow Governance
+
+- Treat OpenSpec as the source of truth for planning and verification.
+- Run delegated expert work as paired model passes when the workflow supports it.
+- Use the configured reviewer personas across all configured workflow models before declaring convergence.
+- Do not declare an active issue ready for a PR until the configured `required_phase_rounds` for planning, verification, and implementation have been completed successfully.
+- Deliver one GitHub issue per pull request.
+- Never open a second workflow-managed PR while one is awaiting human review.
+- The user is the only merger. Resume only after merge confirmation.
+- When the workspace is already in git, prefer checkpoint-first workflow operations and do not bypass automatic checkpoint commits unless there is a clear reason.
+- Prefer the scaffolded `.cursor/commands/workflow-*.md` prompt surface to drive init, planning, implementation, verification, convergence, release, and lesson upkeep.
+- In greenfield mode, scaffold repo assets such as README, docs, logo, and workflows.
+- In brownfield mode, be conservative and avoid intrusive repo changes.
+- Record mistakes, regressions, and plan corrections as lessons before continuing.

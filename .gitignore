@@ -1,0 +1,5 @@
+.DS_Store
+.qodo/
+dist/
+docs/public/
+coverage.out

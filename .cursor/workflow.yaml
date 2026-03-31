@@ -1,0 +1,27 @@
+version: 1
+project:
+  name: Hello Service
+  module_path: github.com/drpaneas/hello-service
+repository:
+  owner: drpaneas
+  name: hello-service
+workflow:
+  issue_delivery: single-pr
+  merge_policy: user-only
+  dual_models:
+    - gpt-5.4
+    - opus-4.6
+  reviewer_roles:
+    - ken-thompson
+    - rob-pike
+    - robert-griesemer
+  required_phase_rounds:
+    planning: 3
+    verification: 3
+    implementation: 3
+  checkpoint_policy: require-commit-when-git-present
+  command_surface: scaffolded-cursor-commands
+  skill:
+    path: .cursor/skills/self-improving-orchestrator/SKILL.md
+    lessons: .cursor/workflow/lessons.jsonl
+    contract: .cursor/workflow/self-improving-skill-contract.md
